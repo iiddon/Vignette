@@ -5,8 +5,8 @@
   "lang": "id",
   "start_url": "./",
   "scope": "./",
-  "display": "fullscreen",
-  "display_override": ["fullscreen", "standalone"],
+  "display": "standalone",
+  "display_override": ["standalone"],
   "background_color": "#0c0c0c",
   "theme_color": "#151515",
   "icons": [

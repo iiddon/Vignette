@@ -1,5 +1,5 @@
 // Vignette service worker: network-first, cadangan dari cache saat offline.
-const CACHE = 'vignette-v1';
+const CACHE = 'vignette-v2';
 const CORE = ['./', 'index.html', 'pwa.js', 'version.js', 'manifest.json', 'icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'favicon-32.png',
   'lib/flashraw/browser.js', 'lib/flashraw/core.js', 'lib/flashraw/errors.js', 'lib/flashraw/flashraw_bindgen.js', 'lib/flashraw/threads.js',
   'lib/flashraw/worker-entry.browser.js', 'lib/flashraw/worker-protocol.js', 'lib/flashraw/worker.browser.js'];
