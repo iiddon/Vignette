@@ -1,6 +1,9 @@
 // Vignette (versi Indonesia): tombol kembali yang aman, kartu "Pasang", dan service worker.
 (() => {
   'use strict';
+  // Di dalam claude.ai (artifact, dalam bingkai) claude.ai sendiri yang mengurus tombol kembali dan penyimpanan
+  const FRAMED = (() => { try { return window.self !== window.top; } catch (e) { return true; } })();
+  if (FRAMED || window.claude) return;
   const NAME = 'Vignette';
   const $ = s => document.querySelector(s);
   const visible = e => !!(e && !e.hidden && e.offsetParent !== null && !e.closest('[hidden]'));
