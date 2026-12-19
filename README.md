@@ -2,7 +2,7 @@
 
 Editor foto profesional yang berjalan di browser, berbahasa Indonesia.
 
-**Buka aplikasinya:** https://iiddon.github.io/vignette/
+**Buka aplikasinya:** https://iiddon.github.io/Vignette/
 
 - Gaya ala film, slider Cahaya/Warna/Efek, kurva nada, masker (langit, subjek, kuas, gradasi), perbaikan titik debu, potong dan luruskan, bingkai dan teks.
 - Bisa membuka file RAW kamera (lewat FlashRaw, lisensi MIT, di `lib/flashraw`).
